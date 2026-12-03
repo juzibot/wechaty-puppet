@@ -137,6 +137,7 @@ type SayablePayloadUnsupportedType =
   | 'CallRecord'
   | 'AppRaw'
   | 'WeChatNote'
+  | 'QuestionList'
 
 export {
   sayablePayloads,

@@ -46,6 +46,7 @@ import type {
   ConsultCardPayload,
   PremiumOnlineAppointmentCardPayload,
   PremiumOnlineAppointmentCardSendPayload,
+  QuestionListPayload,
 } from '../schemas/consult-card.js'
 import type { CallRecordPayload } from '../schemas/call.js'
 import type { ChatHistoryPayload } from '../schemas/chat-history.js'
@@ -343,6 +344,13 @@ const messageMixin = <MinxinBase extends typeof PuppetSkeleton & CacheMixin>(bas
       const allFilterFunction: MessagePayloadFilterFunction = payload => filterFunctionList.every(func => func(payload))
 
       return allFilterFunction
+    }
+
+    async messageQuestionList (
+      messageId: string,
+    ): Promise<QuestionListPayload> {
+      this.log.verbose('PuppetMessageMixin', 'messageQuestionList(%s)', messageId)
+      throw new Error('messageQuestionList is unsupported by this puppet')
     }
 
     async messagePayloadDirty (

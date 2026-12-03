@@ -32,6 +32,7 @@ export enum MessageType {
   WxxdProduct                  = 26,   // Wxxd Product
   WxxdOrder                    = 27,   // Wxxd Order
   Email                        = 28,   // Email
+  QuestionList                 = 29,   // Douyin Question List
 }
 
 /**

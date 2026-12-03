@@ -4,6 +4,28 @@ export enum ConsultCardType {
   QuestionList = 3,
   PhoneCall = 4,
   PhoneCollection = 5,
+  LeadsCard = 6,
+}
+
+export enum LeadsCardStyleType {
+  NoImage = 1,
+  SmallImage = 2,
+  TopImage = 3,
+  Quote = 4,
+}
+
+export interface LeadsCardPriceItem {
+  priceType: string             // 价格名称，如「到手价」
+  priceValue: string            // 价格，素材侧不带 ¥，消息侧可能带 ¥
+}
+
+export interface LeadsCardInfo {
+  styleType: LeadsCardStyleType
+  buttonDesc: string            // 按钮文案
+  bottomDesc?: string           // 底部提示，仅消息侧有
+  imageDesc?: string            // 小图卡配文 / 报价卡商品名
+  sellingPoints?: string[]      // 卖点
+  priceItems?: LeadsCardPriceItem[] // 报价卡价格项
 }
 
 export enum ConsultCardStatus {
@@ -32,6 +54,14 @@ export interface ConsultCardPayload {
   status: ConsultCardStatus     // 卡片状态
   statusMsg: string             // 状态消息
   actions?: ConsultCardAction[] // 卡片操作
+  leadsInfo?: LeadsCardInfo     // 留资卡（cardType=6）样式信息
+  imageUri?: string             // 留资卡图片 uri
+  imageUrl?: string             // 留资卡图片签名地址，有过期时间
+}
+
+export interface QuestionListPayload {
+  title: string
+  questions: string[]
 }
 
 export interface ConsultCardListRequest {
