@@ -144,12 +144,15 @@ import type {
   ConsultCardListRequest,
   ConsultCardListResponse,
   IMComponent,
+  LeadsCardInfo,
+  LeadsCardPriceItem,
+  QuestionListPayload,
   PremiumOnlineAppointmentCardPayload,
   PremiumOnlineAppointmentCardSendPayload,
   PremiumOnlineAppointmentCardListRequest,
   PremiumOnlineAppointmentCardListResponse,
 } from './consult-card.js'
-import { ConsultCardComponentType, ConsultCardMsgType, ConsultCardType, ConsultCardStatus } from './consult-card.js'
+import { ConsultCardComponentType, ConsultCardMsgType, ConsultCardType, ConsultCardStatus, LeadsCardStyleType } from './consult-card.js'
 
 import {
   type TagGroupPayload,
@@ -355,6 +358,9 @@ export {
   type ConsultCardListRequest,
   type ConsultCardListResponse,
   type IMComponent,
+  type LeadsCardInfo,
+  type LeadsCardPriceItem,
+  type QuestionListPayload,
   type PremiumOnlineAppointmentCardPayload,
   type PremiumOnlineAppointmentCardSendPayload,
   type PremiumOnlineAppointmentCardListRequest,
@@ -407,5 +413,6 @@ export {
   ConsultCardMsgType,
   ConsultCardType,
   ConsultCardStatus,
+  LeadsCardStyleType,
   YOU,
 }

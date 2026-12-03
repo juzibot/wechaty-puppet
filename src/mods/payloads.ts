@@ -52,6 +52,9 @@ import type {
   ChannelCardPayload,
   ConsultCardPayload,
   ConsultCardAction,
+  LeadsCardInfo,
+  LeadsCardPriceItem,
+  QuestionListPayload,
   PremiumOnlineAppointmentCardPayload,
   IMComponent,
   TagGroupPayload,
@@ -160,6 +163,7 @@ export type {
   CallMediaEndpointPayload                as CallMediaEndpoint,
   ChatHistoryPayload                      as ChatHistory,
   ConsultCardPayload                      as ConsultCard,
+  QuestionListPayload                     as QuestionList,
   PremiumOnlineAppointmentCardPayload     as PremiumOnlineAppointmentCard,
   IntentCommentPayload                    as IntentComment,
   WxxdShopPayload                          as WxxdShop,
@@ -177,6 +181,8 @@ export type {
   EmailAddress,
   EmailAttachment,
   ConsultCardAction,
+  LeadsCardInfo,
+  LeadsCardPriceItem,
   IMComponent,
 }
 export {
